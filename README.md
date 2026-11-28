@@ -1,4 +1,4 @@
-# Xinkang Zhang (张馨康)
+# Xinkang Zhang
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--5524--7050-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-5524-7050)
 [![Preprint DOI](https://img.shields.io/badge/Zenodo_Preprint-10.5281%2Fzenodo.24563692-007ec6.svg)](https://doi.org/10.5281/zenodo.24563692)
