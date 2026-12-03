@@ -13,6 +13,7 @@ on:
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     permissions:
       contents: write
     env:
@@ -132,6 +133,10 @@ jobs:
           config_timezone: Asia/Shanghai
           config_padding: "0, 26"
           use_prebuilt_image: yes
+          retries: 1
+          retries_delay: 10
+          debug: yes
+          repositories_batch: 20
           repositories_skipped: achievement-sandbox, achievement-qa
           base: header, activity, community, repositories, metadata
           plugin_isocalendar: yes
@@ -237,6 +242,10 @@ jobs:
           config_timezone: Asia/Shanghai
           config_padding: "0, 26"
           use_prebuilt_image: yes
+          retries: 1
+          retries_delay: 10
+          debug: yes
+          repositories_batch: 20
           repositories_skipped: achievement-sandbox, achievement-qa
           base: ""
           plugin_notable: yes
