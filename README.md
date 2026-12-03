@@ -32,11 +32,9 @@
   <img src="./metrics.p5r.overview.svg" alt="6Riemann9 P5R GitHub Overview & 3D Isocalendar" width="100%" />
 </picture>
 
-<!-- 配置 METRICS_TOKEN Secret 后取消下面注释以显示开源贡献、PR Follow-up 与成就面板
 <picture>
   <img src="./metrics.p5r.activity.svg" alt="6Riemann9 P5R Notable Contributions, PR Follow-up & Achievements" width="100%" />
 </picture>
--->
 
 </div>
 
@@ -47,6 +45,14 @@
 </div>
 
 ## 🃏 PALACE ARCHIVES // FEATURED RESEARCH & INTERESTS
+
+<div align="center">
+  <picture>
+    <img src="./assets/p5r-takemi-cutin.png" alt="Tae Takemi — Death Arcana · Empirical Trials & Research" width="100%" />
+  </picture>
+</div>
+
+<br />
 
 - **Test-Time Scaling & Inference-Time Alignment**: Best-of-N (BoN) scaling limits, verifier overoptimization, and reward hacking phase transitions.
 - **Statistical Learning & Minimax Theory**: Finite-sample calibration–compute tradeoffs, quantile spacings, and cross-prompt heterogeneity (Simpson confounding & sample standardization boundaries).
@@ -72,6 +78,14 @@ Establishes tight finite-sample minimax bounds for Best-of-N calibration–compu
 </div>
 
 ## 🗡️ CONFIDANTS // OPEN-SOURCE AI INFRA CONTRIBUTIONS & PROJECTS
+
+<div align="center">
+  <picture>
+    <img src="./assets/p5r-makoto-cutin.png" alt="Makoto Niijima (Queen) — Priestess Arcana · AI Infra & Systems" width="100%" />
+  </picture>
+</div>
+
+<br />
 
 | Ecosystem | Repository | Focus Area | Status |
 | :--- | :--- | :--- | :--- |
