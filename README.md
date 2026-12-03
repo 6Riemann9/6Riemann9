@@ -32,9 +32,11 @@
   <img src="./metrics.p5r.overview.svg" alt="6Riemann9 P5R GitHub Overview & 3D Isocalendar" width="100%" />
 </picture>
 
+<!-- 配置 METRICS_TOKEN Secret 后取消下面注释以显示开源贡献、PR Follow-up 与成就面板
 <picture>
-  <img src="./metrics.p5r.activity.svg" alt="6Riemann9 P5R Coding Habits & Notable Contributions" width="100%" />
+  <img src="./metrics.p5r.activity.svg" alt="6Riemann9 P5R Notable Contributions, PR Follow-up & Achievements" width="100%" />
 </picture>
+-->
 
 </div>
 
@@ -46,11 +48,11 @@
 
 ## 🃏 PALACE ARCHIVES // FEATURED RESEARCH & INTERESTS
 
-- **Test-Time Scaling & Inference-Time Alignment**: Best-of-$N$ ($BoN$) scaling limits, verifier overoptimization, and reward hacking phase transitions.
+- **Test-Time Scaling & Inference-Time Alignment**: Best-of-N (BoN) scaling limits, verifier overoptimization, and reward hacking phase transitions.
 - **Statistical Learning & Minimax Theory**: Finite-sample calibration–compute tradeoffs, quantile spacings, and cross-prompt heterogeneity (Simpson confounding & sample standardization boundaries).
 - **Multi-Verifier Ensembles**: Correlation asymmetry, spectral safety paths, and extreme-value copula tail dependence.
 
-### ✦ [**Joint Calibration–Compute Limits of Best-of-$N$ Scaling: Minimax Theory, Prompt Heterogeneity, and an Empirical Audit**](https://github.com/6Riemann9/test-time-scaling-theory)
+### ✦ [**Joint Calibration–Compute Limits of Best-of-N Scaling: Minimax Theory, Prompt Heterogeneity, and an Empirical Audit**](https://github.com/6Riemann9/test-time-scaling-theory)
 
 Establishes tight finite-sample minimax bounds for Best-of-$N$ calibration–compute allocation, exact online Z-score standardization limits under prompt heterogeneity, and a **1,034,491-trajectory** empirical audit across five verifier–benchmark suites.
 

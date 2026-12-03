@@ -128,16 +128,16 @@
     </g>
 
     <!-- Right Name Plate: XINKANG ZHANG -->
-    <g transform="translate(650, 38) skewX(-12)">
-      <rect x="4" y="4" width="212" height="36" fill="#0B0B0F"/>
-      <rect x="0" y="0" width="212" height="36" fill="#FFFFFF" stroke="#0B0B0F" stroke-width="2.5"/>
-      <text x="106" y="24" font-size="18" fill="#0B0B0F" text-anchor="middle" class="sub-text">XINKANG ZHANG</text>
+    <g transform="translate(648, 38) skewX(-12)">
+      <rect x="4" y="4" width="218" height="36" fill="#0B0B0F"/>
+      <rect x="0" y="0" width="218" height="36" fill="#FFFFFF" stroke="#0B0B0F" stroke-width="2.5"/>
+      <text x="109" y="24" font-size="18" fill="#0B0B0F" text-anchor="middle" class="sub-text">XINKANG ZHANG</text>
     </g>
 
     <!-- Right Role Tag -->
-    <g transform="translate(668, 84) skewX(-12)">
-      <rect x="0" y="0" width="194" height="22" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="1.5"/>
-      <text x="97" y="15" font-size="11.5" fill="#FFD100" text-anchor="middle" class="sub-text">INDEPENDENT RESEARCHER</text>
+    <g transform="translate(642, 84) skewX(-12)">
+      <rect x="0" y="0" width="224" height="22" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="1.5"/>
+      <text x="112" y="15" font-size="11" fill="#FFD100" text-anchor="middle" class="sub-text">INDEPENDENT RESEARCHER</text>
     </g>
 
     <!-- Bottom Slogan Banner -->
