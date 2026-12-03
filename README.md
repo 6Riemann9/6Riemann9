@@ -54,7 +54,7 @@
 
 ### ✦ [**Joint Calibration–Compute Limits of Best-of-N Scaling: Minimax Theory, Prompt Heterogeneity, and an Empirical Audit**](https://github.com/6Riemann9/test-time-scaling-theory)
 
-Establishes tight finite-sample minimax bounds for Best-of-$N$ calibration–compute allocation, exact online Z-score standardization limits under prompt heterogeneity, and a **1,034,491-trajectory** empirical audit across five verifier–benchmark suites.
+Establishes tight finite-sample minimax bounds for Best-of-N calibration–compute allocation, exact online Z-score standardization limits under prompt heterogeneity, and a **1,034,491-trajectory** empirical audit across five verifier–benchmark suites.
 
 <details>
 <summary>🃏 Expand Key Theorems & 1,034,491-Trajectory Empirical Audit</summary>
