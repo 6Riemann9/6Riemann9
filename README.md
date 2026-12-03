@@ -33,7 +33,7 @@
 </picture>
 
 <picture>
-  <img src="./metrics.p5r.activity.svg" alt="6Riemann9 P5R Notable Contributions, PR Follow-up & Achievements" width="100%" />
+  <img src="./metrics.p5r.activity.svg" alt="6Riemann9 P5R Notable Contributions & PR Follow-up" width="100%" />
 </picture>
 
 </div>

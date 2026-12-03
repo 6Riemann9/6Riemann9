@@ -135,7 +135,6 @@ jobs:
           use_prebuilt_image: yes
           retries: 1
           retries_delay: 10
-          debug: yes
           repositories_batch: 20
           repositories_skipped: achievement-sandbox, achievement-qa
           base: header, activity, community, repositories, metadata
@@ -230,7 +229,7 @@ jobs:
               if (map[key]) node.setAttribute("fill", map[key]);
             });
 
-      - name: Render P5R Notable, Follow-up & Achievements (with METRICS_TOKEN)
+      - name: Render P5R Notable & Follow-up (with METRICS_TOKEN)
         if: env.HAS_METRICS_TOKEN == 'true'
         uses: lowlighter/metrics@latest
         with:
@@ -244,7 +243,6 @@ jobs:
           use_prebuilt_image: yes
           retries: 1
           retries_delay: 10
-          debug: yes
           repositories_batch: 20
           repositories_skipped: achievement-sandbox, achievement-qa
           base: ""
@@ -254,10 +252,6 @@ jobs:
           plugin_notable_from: organization
           plugin_followup: yes
           plugin_followup_sections: user
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: C
-          plugin_achievements_limit: 8
           extras_css: |
             :root {
               --color-calendar-graph-day-bg: #23232e !important;
