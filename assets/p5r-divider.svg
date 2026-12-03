@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 32" width="960" height="32" role="presentation">
+  <!-- Background Accent Slashes -->
+  <polygon points="24,13 425,13 417,19 16,19" fill="#181820"/>
+  <polygon points="36,14 420,14 414,18 30,18" fill="#E60012"/>
+  <polygon points="90,10 118,10 110,22 82,22" fill="#FFFFFF"/>
+  <polygon points="245,11 262,11 255,21 238,21" fill="#0B0B0F" stroke="#E60012" stroke-width="1.5"/>
+
+  <polygon points="543,13 944,13 936,19 535,19" fill="#181820"/>
+  <polygon points="546,14 930,14 924,18 540,18" fill="#E60012"/>
+  <polygon points="842,10 870,10 862,22 834,22" fill="#FFFFFF"/>
+  <polygon points="698,11 715,11 708,21 691,21" fill="#0B0B0F" stroke="#E60012" stroke-width="1.5"/>
+
+  <!-- Center P5R Star Crest -->
+  <g transform="translate(480, 16)">
+    <polygon points="-28,0 -16,-11 16,-11 28,0 16,11 -16,11" fill="#0B0B0F" stroke="#E60012" stroke-width="2.5"/>
+    <polygon points="0,-10 3,-3 10,-2 5,3 6,10 0,6 -6,10 -5,3 -10,-2 -3,-3" fill="#FFD100"/>
+  </g>
+</svg>

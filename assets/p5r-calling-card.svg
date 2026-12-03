@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 170" width="960" height="170" role="img" aria-label="6Riemann9 Persona 5 Royal Calling Card">
+  <defs>
+    <!-- P5R Comic Halftone Pattern -->
+    <pattern id="halftone" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <circle cx="4" cy="4" r="2.1" fill="#0B0B0F" opacity="0.28"/>
+      <circle cx="10" cy="10" r="1.4" fill="#FFFFFF" opacity="0.16"/>
+    </pattern>
+    <!-- Diagonal Stripe Overlay -->
+    <pattern id="stripes" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+      <rect width="12" height="24" fill="#14141B" opacity="0.75"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="6" y="6" width="948" height="158" rx="4"/>
+    </clipPath>
+    <style>
+      .letter-box {
+        font-family: Impact, "Arial Black", "Segoe UI Black", "Helvetica Neue", sans-serif;
+        font-weight: 900;
+        text-anchor: middle;
+        dominant-baseline: central;
+      }
+      .sub-text {
+        font-family: "Segoe UI Black", Impact, "Arial Black", sans-serif;
+        font-weight: 900;
+        letter-spacing: 2px;
+      }
+      @keyframes starPulse {
+        0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.95; }
+        50% { transform: scale(1.14) rotate(12deg); opacity: 1; }
+      }
+      @keyframes starSpin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      .star-pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: starPulse 3.4s ease-in-out infinite;
+      }
+      .star-spin {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: starSpin 16s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Shadow & Border Frame -->
+  <rect x="10" y="10" width="948" height="156" rx="4" fill="#FFFFFF"/>
+  <rect x="6" y="6" width="948" height="158" rx="4" fill="#0B0B0F" stroke="#E60012" stroke-width="4"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background Diagonal Layers -->
+    <rect x="0" y="0" width="960" height="170" fill="url(#stripes)"/>
+    <polygon points="590,0 960,0 960,170 480,170" fill="#E60012"/>
+    <polygon points="620,0 960,0 960,170 510,170" fill="url(#halftone)"/>
+    <!-- Sharp White Speed Shards -->
+    <polygon points="565,0 595,0 485,170 455,170" fill="#FFFFFF"/>
+    <polygon points="545,0 555,0 445,170 435,170" fill="#E60012"/>
+    <polygon points="0,0 135,0 65,170 0,170" fill="#E60012"/>
+    <polygon points="122,0 140,0 70,170 52,170" fill="#FFFFFF"/>
+    <polygon points="880,0 960,0 960,95 820,0" fill="#0B0B0F" opacity="0.88"/>
+
+    <!-- Decorative P5R Stars -->
+    <g class="star-spin" opacity="0.9">
+      <polygon points="895,22 901,38 918,39 904,49 909,65 895,55 881,65 886,49 872,39 889,38" fill="#FFD100" stroke="#0B0B0F" stroke-width="2"/>
+    </g>
+    <g class="star-pulse">
+      <polygon points="50,36 55,48 68,49 58,57 61,70 50,62 39,70 42,57 32,49 45,48" fill="#FFFFFF" stroke="#0B0B0F" stroke-width="2"/>
+    </g>
+    <polygon points="835,112 839,122 850,123 841,129 844,140 835,133 826,140 829,129 820,123 831,122" fill="#FFFFFF" opacity="0.9"/>
+    <polygon points="918,125 921,132 929,133 923,138 925,146 918,141 911,146 913,138 907,133 915,132" fill="#FFD100"/>
+
+    <!-- Ransom-Note Cutout Letters: 6 R I E M A N N 9 -->
+    <!-- 6 -->
+    <g transform="translate(152, 62) rotate(-6)">
+      <rect x="-24" y="-29" width="48" height="58" fill="#FFFFFF"/>
+      <rect x="-21" y="-26" width="42" height="52" fill="#E60012" stroke="#0B0B0F" stroke-width="2.5"/>
+      <text x="0" y="1" font-size="38" fill="#FFFFFF" class="letter-box">6</text>
+    </g>
+    <!-- R -->
+    <g transform="translate(206, 56) rotate(4)">
+      <rect x="-24" y="-29" width="48" height="58" fill="#E60012"/>
+      <rect x="-21" y="-26" width="42" height="52" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="2.5"/>
+      <text x="0" y="1" font-size="38" fill="#FFFFFF" class="letter-box">R</text>
+    </g>
+    <!-- I -->
+    <g transform="translate(254, 65) rotate(-5)">
+      <rect x="-18" y="-28" width="36" height="56" fill="#0B0B0F"/>
+      <rect x="-15" y="-25" width="30" height="50" fill="#FFFFFF" stroke="#0B0B0F" stroke-width="2.5"/>
+      <text x="0" y="1" font-size="37" fill="#0B0B0F" class="letter-box">I</text>
+    </g>
+    <!-- E -->
+    <g transform="translate(302, 57) rotate(5)">
+      <rect x="-23" y="-29" width="46" height="58" fill="#FFFFFF"/>
+      <rect x="-20" y="-26" width="40" height="52" fill="#E60012" stroke="#0B0B0F" stroke-width="2.5"/>
+      <text x="0" y="1" font-size="38" fill="#FFFFFF" class="letter-box">E</text>
+    </g>
+    <!-- M -->
+    <g transform="translate(358, 63) rotate(-3)">
+      <rect x="-27" y="-30" width="54" height="60" fill="#E60012"/>
+      <rect x="-24" y="-27" width="48" height="54" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="2.5"/>
+      <text x="0" y="1" font-size="38" fill="#FFD100" class="letter-box">M</text>
+    </g>
+    <!-- A -->
+    <g transform="translate(416, 56) rotate(4)">
+      <rect x="-24" y="-29" width="48" height="58" fill="#FFFFFF"/>
+      <rect x="-21" y="-26" width="42" height="52" fill="#E60012" stroke="#0B0B0F" stroke-width="2.5"/>
+      <text x="0" y="1" font-size="38" fill="#FFFFFF" class="letter-box">A</text>
+    </g>
+    <!-- N -->
+    <g transform="translate(470, 64) rotate(-4)">
+      <rect x="-24" y="-29" width="48" height="58" fill="#E60012"/>
+      <rect x="-21" y="-26" width="42" height="52" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="2.5"/>
+      <text x="0" y="1" font-size="38" fill="#FFFFFF" class="letter-box">N</text>
+    </g>
+    <!-- N -->
+    <g transform="translate(524, 57) rotate(3)">
+      <rect x="-24" y="-29" width="48" height="58" fill="#0B0B0F"/>
+      <rect x="-21" y="-26" width="42" height="52" fill="#FFFFFF" stroke="#0B0B0F" stroke-width="2.5"/>
+      <text x="0" y="1" font-size="38" fill="#E60012" class="letter-box">N</text>
+    </g>
+    <!-- 9 -->
+    <g transform="translate(578, 63) rotate(-5)">
+      <rect x="-24" y="-29" width="48" height="58" fill="#FFFFFF"/>
+      <rect x="-21" y="-26" width="42" height="52" fill="#0B0B0F" stroke="#E60012" stroke-width="2.5"/>
+      <text x="0" y="1" font-size="38" fill="#FFD100" class="letter-box">9</text>
+    </g>
+
+    <!-- Right Name Plate: XINKANG ZHANG -->
+    <g transform="translate(650, 38) skewX(-12)">
+      <rect x="4" y="4" width="212" height="36" fill="#0B0B0F"/>
+      <rect x="0" y="0" width="212" height="36" fill="#FFFFFF" stroke="#0B0B0F" stroke-width="2.5"/>
+      <text x="106" y="24" font-size="18" fill="#0B0B0F" text-anchor="middle" class="sub-text">XINKANG ZHANG</text>
+    </g>
+
+    <!-- Right Role Tag -->
+    <g transform="translate(668, 84) skewX(-12)">
+      <rect x="0" y="0" width="194" height="22" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="1.5"/>
+      <text x="97" y="15" font-size="11.5" fill="#FFD100" text-anchor="middle" class="sub-text">INDEPENDENT RESEARCHER</text>
+    </g>
+
+    <!-- Bottom Slogan Banner -->
+    <g transform="translate(132, 118) skewX(-14)">
+      <rect x="4" y="4" width="664" height="30" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="664" height="30" fill="#0B0B0F" stroke="#E60012" stroke-width="2.5"/>
+      <polygon points="0,0 185,0 172,30 0,30" fill="#E60012"/>
+      <text x="89" y="20" font-size="13.5" fill="#FFFFFF" text-anchor="middle" class="sub-text">TAKE YOUR COMPUTE</text>
+      <text x="425" y="20" font-size="13.5" fill="#FFFFFF" text-anchor="middle" class="sub-text">★  MINIMAX THEORY  ×  TEST-TIME SCALING  ×  AI INFRA</text>
+    </g>
+  </g>
+</svg>
