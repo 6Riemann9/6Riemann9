@@ -127,11 +127,11 @@
       <text x="0" y="1" font-size="38" fill="#FFD100" class="letter-box">9</text>
     </g>
 
-    <!-- Right Name Plate: XINKANG ZHANG -->
+    <!-- Right Name Plate: MIZU -->
     <g transform="translate(648, 38) skewX(-12)">
       <rect x="4" y="4" width="218" height="36" fill="#0B0B0F"/>
       <rect x="0" y="0" width="218" height="36" fill="#FFFFFF" stroke="#0B0B0F" stroke-width="2.5"/>
-      <text x="109" y="24" font-size="18" fill="#0B0B0F" text-anchor="middle" class="sub-text">XINKANG ZHANG</text>
+      <text x="109" y="24" font-size="18" fill="#0B0B0F" text-anchor="middle" class="sub-text">MIZU</text>
     </g>
 
     <!-- Right Role Tag -->
