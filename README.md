@@ -14,7 +14,7 @@
 [![Zenodo Preprint](https://img.shields.io/badge/PREPRINT-10.5281%2Fzenodo.24563692-0B0B0F?style=for-the-badge&logo=zenodo&logoColor=FFFFFF&labelColor=E60012)](https://doi.org/10.5281/zenodo.24563692)
 [![Zenodo Code](https://img.shields.io/badge/CODE_DOI-10.5281%2Fzenodo.24563479-E60012?style=for-the-badge&logo=zenodo&logoColor=FFFFFF&labelColor=0B0B0F)](https://doi.org/10.5281/zenodo.24563479)
 [![WHU](https://img.shields.io/badge/WUHAN_UNIV-B.ENG._2021--2025-0B0B0F?style=for-the-badge&labelColor=E60012)](https://github.com/6Riemann9)
-[![Contact](https://img.shields.io/badge/EMAIL-3203235490%40qq.com-E60012?style=for-the-badge&logo=maildotru&logoColor=FFD100&labelColor=0B0B0F)](mailto:3203235490@qq.com)
+[![Contact](https://img.shields.io/badge/EMAIL-equaxis%40163.com-E60012?style=for-the-badge&logo=maildotru&logoColor=FFD100&labelColor=0B0B0F)](mailto:equaxis@163.com)
 
 </div>
 
