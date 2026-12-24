@@ -1,7 +1,7 @@
 <div align="center">
 
 <picture>
-  <img src="./assets/p5r-banner.png" alt="Persona 5 Royal Style Anime Banner" width="100%" />
+  <img src="./assets/p5r-banner.webp" alt="Persona 5 Royal Style Anime Banner" width="100%" />
 </picture>
 
 <picture>
@@ -29,11 +29,11 @@
 <div align="center">
 
 <picture>
-  <img src="./metrics.p5r.overview.svg" alt="6Riemann9 P5R GitHub Overview & 3D Isocalendar" width="100%" />
+  <img src="https://raw.githubusercontent.com/6Riemann9/6Riemann9/metrics-output/metrics.p5r.overview.svg" alt="6Riemann9 P5R GitHub Overview & 3D Isocalendar" width="100%" />
 </picture>
 
 <picture>
-  <img src="./metrics.p5r.activity.svg" alt="6Riemann9 P5R Notable Contributions & PR Follow-up" width="100%" />
+  <img src="https://raw.githubusercontent.com/6Riemann9/6Riemann9/metrics-output/metrics.p5r.activity.svg" alt="6Riemann9 P5R Notable Contributions & PR Follow-up" width="100%" />
 </picture>
 
 </div>
@@ -48,7 +48,7 @@
 
 <div align="center">
   <picture>
-    <img src="./assets/p5r-takemi-cutin.png" alt="Tae Takemi — Death Arcana · Empirical Trials & Research" width="100%" />
+    <img src="./assets/p5r-takemi-cutin.webp" alt="Tae Takemi — Death Arcana · Empirical Trials & Research" width="100%" />
   </picture>
 </div>
 
@@ -56,9 +56,11 @@
 
 - **Test-Time Scaling & Inference-Time Alignment**: Best-of-N (BoN) scaling limits, verifier overoptimization, and reward hacking phase transitions.
 - **Statistical Learning & Minimax Theory**: Finite-sample calibration–compute tradeoffs, quantile spacings, and cross-prompt heterogeneity (Simpson confounding & sample standardization boundaries).
-- **Multi-Verifier Ensembles**: Correlation asymmetry, spectral safety paths, and extreme-value copula tail dependence.
+- **Multi-Verifier Ensembles & LLM Systems**: Correlation asymmetry, spectral safety paths, bit-plane KV-cache Triton kernels, and governed agent runtimes.
 
-### ✦ [**Joint Calibration–Compute Limits of Best-of-N Scaling: Minimax Theory, Prompt Heterogeneity, and an Empirical Audit**](https://github.com/6Riemann9/test-time-scaling-theory)
+### ✦ [**Joint Calibration–Compute Limits of Best-of-N Scaling: Minimax Theory, Prompt Heterogeneity, and an Empirical Audit**](https://doi.org/10.5281/zenodo.24563692)
+
+> 📄 [Preprint (Zenodo DOI)](https://doi.org/10.5281/zenodo.24563692) · 📦 [Code & Reproducibility Archive (Zenodo DOI)](https://doi.org/10.5281/zenodo.24563479)
 
 Establishes tight finite-sample minimax bounds for Best-of-N calibration–compute allocation, exact online Z-score standardization limits under prompt heterogeneity, and a **1,034,491-trajectory** empirical audit across five verifier–benchmark suites.
 
@@ -81,7 +83,7 @@ Establishes tight finite-sample minimax bounds for Best-of-N calibration–compu
 
 <div align="center">
   <picture>
-    <img src="./assets/p5r-makoto-cutin.png" alt="Makoto Niijima (Queen) — Priestess Arcana · AI Infra & Systems" width="100%" />
+    <img src="./assets/p5r-makoto-cutin.webp" alt="Makoto Niijima (Queen) — Priestess Arcana · AI Infra & Systems" width="100%" />
   </picture>
 </div>
 
@@ -89,12 +91,14 @@ Establishes tight finite-sample minimax bounds for Best-of-N calibration–compu
 
 | Ecosystem | Repository | Focus Area | Status |
 | :--- | :--- | :--- | :--- |
-| **vLLM / AIBrix** | [`vllm-project/aibrix`](https://github.com/vllm-project/aibrix) | LLM Inference Infrastructure & Routing | **Merged PRs** |
-| **Google ADK** | [`google/adk-go`](https://github.com/google/adk-go) | Agent Development Kit for Go | **Merged PRs** |
-| **eBPF Observability** | [`eunomia-bpf/agentsight`](https://github.com/eunomia-bpf/agentsight) | eBPF AI Agent Runtime Observability | **Merged PRs** |
-| **GPU Cluster** | [`gpustack/gpustack`](https://github.com/gpustack/gpustack) | GPU Cluster Management for LLMs | **Merged PRs** |
+| **Terminal / Agent UX** | [`stencil-hq/tern`](https://github.com/stencil-hq/tern) | Terminal Workspace, Windows ConPTY & Platform Engineering | **16 Merged PRs** |
+| **eBPF Observability** | [`eunomia-bpf/agentsight`](https://github.com/eunomia-bpf/agentsight) · [`bpftime`](https://github.com/eunomia-bpf/bpftime) | System-Level AI Agent & Userspace eBPF Observability | **8 Merged PRs** |
+| **Google ADK** | [`google/adk-go`](https://github.com/google/adk-go) | Agent Development Kit for Go | **4 Merged PRs** |
+| **LLM Inference Infra** | [`vllm-project/aibrix`](https://github.com/vllm-project/aibrix) · [`llm-d/llm-d-router`](https://github.com/llm-d/llm-d-router) | GenAI Inference Routing & Serving Infrastructure | **3 Merged PRs** |
+| **Storage & GPU Serving** | [`apache/tsfile`](https://github.com/apache/tsfile) · [`gpustack/gpustack`](https://github.com/gpustack/gpustack) | Apache Columnar Storage Engine & GPU Cluster Manager | **Merged PRs** |
+| **Agent & Systems Tooling** | [`rerunner`](https://github.com/aakash1552005/rerunner) · [`coordledger`](https://github.com/javadzareei/coordledger) · [`corvus`](https://github.com/corvus-gateway/corvus) · [`libsixel`](https://github.com/saitoha/libsixel) · [`lwgps`](https://github.com/MaJerle/lwgps) | Deterministic Replay, Safety Gates, Proxies & C Parsers | **Merged PRs** |
 
-**Personal Repositories:** [`test-time-scaling-theory`](https://github.com/6Riemann9/test-time-scaling-theory) · [`equaxis-agent`](https://github.com/6Riemann9/equaxis-agent) · [`mizurisu-agent`](https://github.com/6Riemann9/mizurisu-agent) · [`bitplane-paged-attn`](https://github.com/6Riemann9/bitplane-paged-attn)
+**Personal Projects:** [`equaxis-agent`](https://github.com/6Riemann9/equaxis-agent) · [`bitplane-paged-attn`](https://github.com/6Riemann9/bitplane-paged-attn) · [`mizurisu-agent`](https://github.com/6Riemann9/mizurisu-agent) · [`test-catalog`](https://github.com/6Riemann9/test-catalog) · [`borrow-mouse`](https://github.com/6Riemann9/borrow-mouse) · [`test-time-scaling-theory (Zenodo Archive)`](https://doi.org/10.5281/zenodo.24563479)
 
 <div align="center">
   <picture>
